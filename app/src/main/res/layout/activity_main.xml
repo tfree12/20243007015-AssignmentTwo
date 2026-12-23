@@ -1,0 +1,26 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#FFFFFF" android:orientation="vertical">
+    <ImageView android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="8" android:scaleType="centerInside"
+        android:contentDescription="@string/app_name" android:src="@drawable/img_wackamole_banner" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="2" android:layout_margin="20dp">
+        <Button android:id="@+id/play" android:text="@string/play"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="18sp" android:textAllCaps="false"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="2" android:layout_margin="20dp">
+        <Button android:id="@+id/leaderboard" android:text="@string/leaderboard"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="18sp" android:textAllCaps="false"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

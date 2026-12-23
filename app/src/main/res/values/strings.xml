@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Whack-a-Mole</string>
+    <string name="play">Play Game</string>
+    <string name="leaderboard">Leaderboard</string>
+    <string name="submit">Submit</string>
+    <string name="score">Score: %1$d</string>
+    <string name="time">Time: %1$d</string>
+    <string name="hole">Empty hole</string>
+    <string name="mole">Mole</string>
+    <string name="name_hint">Enter name</string>
+    <string name="avatar">Avatar Colour</string>
+    <string name="choose">Choose an avatar colour</string>
+    <string name="scored">%1$s scored:</string>
+    <string name="empty">Play a game to add the first score.</string>
+</resources>
